@@ -1,0 +1,513 @@
+<!DOCTYPE html>
+<!-- saved from url=(0040)http://localhost:8765/preview%20(3).html -->
+<html lang="en" class="hydrated"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+  
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Timeless Cam support and privacy policy.">
+  <title>Timeless Cam — Support &amp; Privacy</title>
+  <style>
+    :root {
+      --bg: #050505;
+      --panel: #0d0d0d;
+      --panel-2: #111111;
+      --text: #c9b27c;
+      --text-soft: #b39b67;
+      --muted: #74747a;
+      --line: rgba(201, 178, 124, 0.18);
+      --line-soft: rgba(255,255,255,0.06);
+      --shadow: 0 16px 40px rgba(0,0,0,0.35);
+      --radius: 22px;
+      --maxw: 980px;
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+
+    body {
+      margin: 0;
+      background: linear-gradient(180deg, #020202 0%, #070707 100%);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", Arial, sans-serif;
+      line-height: 1.75;
+      -webkit-font-smoothing: antialiased;
+      text-rendering: optimizeLegibility;
+    }
+
+    a { color: var(--text); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+
+    .wrap {
+      width: min(var(--maxw), calc(100% - 32px));
+      margin: 0 auto;
+    }
+
+    header {
+      min-height: 48vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 64px 0 36px;
+    }
+
+    .hero {
+      width: 100%;
+      max-width: 860px;
+    }
+
+    .brand {
+      margin: 0;
+      font-size: clamp(2.1rem, 7vw, 4.2rem);
+      font-weight: 700;
+      letter-spacing: 0.24em;
+      color: var(--text);
+      text-transform: uppercase;
+    }
+
+    .tagline {
+      margin: 18px 0 0;
+      color: var(--muted);
+      font-size: clamp(0.95rem, 2vw, 1.18rem);
+      letter-spacing: 0.28em;
+      text-transform: uppercase;
+    }
+
+    .intro {
+      margin: 26px auto 0;
+      max-width: 720px;
+      color: #a7a0a9;
+      font-size: 1rem;
+    }
+
+    nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      justify-content: center;
+      margin-top: 30px;
+    }
+
+    nav a {
+      border: 1px solid var(--line);
+      padding: 10px 16px;
+      border-radius: 999px;
+      background: rgba(201, 178, 124, 0.03);
+      color: var(--text-soft);
+      font-size: 0.92rem;
+      letter-spacing: 0.04em;
+    }
+
+    main {
+      padding: 10px 0 54px;
+    }
+
+    section {
+      background: linear-gradient(180deg, var(--panel) 0%, var(--panel-2) 100%);
+      border: 1px solid var(--line-soft);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      padding: clamp(22px, 4vw, 40px);
+      margin: 18px 0;
+    }
+
+    h2 {
+      margin: 0 0 18px;
+      font-size: clamp(1.35rem, 2vw, 1.9rem);
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--text);
+    }
+
+    .section-desc {
+      margin: 0 0 20px;
+      color: #9d959f;
+    }
+
+    .dual-block {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 18px;
+      padding: 18px 0;
+      border-top: 1px solid var(--line-soft);
+    }
+
+    .dual-block:first-of-type {
+      border-top: none;
+      padding-top: 0;
+    }
+
+    .lang-card {
+      background: rgba(255,255,255,0.015);
+      border: 1px solid var(--line-soft);
+      border-radius: 16px;
+      padding: 16px 16px 14px;
+    }
+
+    .lang-label {
+      display: inline-block;
+      margin-bottom: 10px;
+      font-size: 0.78rem;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--muted);
+    }
+
+    h3 {
+      margin: 0 0 10px;
+      font-size: 1.02rem;
+      color: var(--text-soft);
+    }
+
+    p {
+      margin: 0 0 10px;
+      color: #d1c7b2;
+    }
+
+    ul, ol {
+      margin: 0;
+      padding-left: 18px;
+      color: #d1c7b2;
+    }
+
+    li { margin: 7px 0; }
+
+    .faq-item {
+      border-top: 1px solid var(--line-soft);
+      padding-top: 18px;
+      margin-top: 18px;
+    }
+
+    .faq-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 18px;
+    }
+
+    .contact-box {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 14px;
+      margin-top: 6px;
+    }
+
+    .contact-item {
+      border: 1px solid var(--line-soft);
+      border-radius: 16px;
+      padding: 15px 16px;
+      background: rgba(255,255,255,0.015);
+    }
+
+    .contact-title {
+      display: block;
+      color: var(--muted);
+      font-size: 0.78rem;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      margin-bottom: 6px;
+    }
+
+    .small {
+      color: var(--muted);
+      font-size: 0.93rem;
+    }
+
+    footer {
+      text-align: center;
+      padding: 16px 0 54px;
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+
+    .footer-line {
+      margin-top: 8px;
+    }
+
+    @media (max-width: 800px) {
+      .dual-block,
+      .faq-grid,
+      .contact-box {
+        grid-template-columns: 1fr;
+      }
+
+      header {
+        min-height: 40vh;
+        padding-top: 54px;
+      }
+
+      .brand {
+        letter-spacing: 0.18em;
+      }
+
+      .tagline {
+        letter-spacing: 0.18em;
+      }
+    }
+  </style>
+<script src="chrome-extension://kapjaoifikajdcdehfdlmojlepfpkpoe/sqrx-email-notifier/sqrx-email-notifier.esm.js" type="module" data-resources-url="chrome-extension://kapjaoifikajdcdehfdlmojlepfpkpoe/sqrx-email-notifier/" data-stencil-namespace="sqrx-email-notifier" id="sqrx-email-notifier"></script><script src="chrome-extension://kapjaoifikajdcdehfdlmojlepfpkpoe/sqrx-notification-bar/sqrx-notification-bar.esm.js" type="module" data-resources-url="chrome-extension://kapjaoifikajdcdehfdlmojlepfpkpoe/sqrx-notification-bar/" data-stencil-namespace="sqrx-notification-bar" id="sqrx-notification-bar"></script><script src="chrome-extension://kapjaoifikajdcdehfdlmojlepfpkpoe/sqrx-dialog/sqrx-dialog.esm.js" type="module" data-resources-url="chrome-extension://kapjaoifikajdcdehfdlmojlepfpkpoe/sqrx-dialog/" data-stencil-namespace="sqrx-dialog" id="sqrx-dialog"></script></head>
+<body>
+  <header class="wrap">
+    <div class="hero">
+      <h1 class="brand">Timeless Cam</h1>
+      <p class="tagline">Where Past Meets Present</p>
+      <p class="intro">
+        Support information and privacy policy for Timeless Cam.<br>
+        Timeless Cam 技术支持与隐私政策页面。
+      </p>
+
+      
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section id="support">
+      <h2>Support / 使用支持</h2>
+      <p class="section-desc">
+        A simple guide to help you use Timeless Cam.<br>
+        帮助你快速使用 Timeless Cam 的简要说明。
+      </p>
+
+      <div class="dual-block">
+        <div class="lang-card">
+          <span class="lang-label">English</span>
+          <h3>About Timeless Cam</h3>
+          <p>
+            Timeless Cam is a photo and camera app designed to recreate old photos,
+            compare then and now, and combine different moments into one visual story.
+          </p>
+        </div>
+        <div class="lang-card">
+          <span class="lang-label">中文</span>
+          <h3>关于 Timeless Cam（时光相机）</h3>
+          <p>
+            Timeless Cam（时光相机）是一款用于重拍旧照片、对比过去与现在，并将不同时间瞬间组合成一段视觉故事的相机与照片应用。
+          </p>
+        </div>
+      </div>
+
+      <div class="dual-block">
+        <div class="lang-card">
+          <span class="lang-label">English</span>
+          <h3>Classic Mode</h3>
+          <ol>
+            <li>Select an old or reference photo from your photo library.</li>
+            <li>Use it as a guide while capturing a new photo.</li>
+            <li>Adjust alignment, zoom, opacity, and the split position.</li>
+            <li>Preview and save the finished image to your photo library.</li>
+          </ol>
+        </div>
+        <div class="lang-card">
+          <span class="lang-label">中文</span>
+          <h3>经典模式</h3>
+          <ol>
+            <li>从系统相册中选择一张旧照片或参考照片。</li>
+            <li>以该照片为辅助取景，拍摄新的照片。</li>
+            <li>调整对齐、缩放、透明度和分割位置。</li>
+            <li>预览效果后，将成品保存到系统相册。</li>
+          </ol>
+        </div>
+      </div>
+
+      <div class="dual-block">
+        <div class="lang-card">
+          <span class="lang-label">English</span>
+          <h3>Seasons Mode</h3>
+          <ol>
+            <li>Select or capture four photos.</li>
+            <li>Arrange them in your preferred order.</li>
+            <li>Adjust year labels, theme, border, spacing, and filter.</li>
+            <li>Export the completed timeline to your photo library.</li>
+          </ol>
+        </div>
+        <div class="lang-card">
+          <span class="lang-label">中文</span>
+          <h3>四季模式</h3>
+          <ol>
+            <li>选择或拍摄四张照片。</li>
+            <li>按你喜欢的顺序排列。</li>
+            <li>调整年份、主题、边框、间距和滤镜。</li>
+            <li>导出完整的时间线图片到系统相册。</li>
+          </ol>
+        </div>
+      </div>
+
+      <div class="dual-block">
+        <div class="lang-card">
+          <span class="lang-label">English</span>
+          <h3>Permissions</h3>
+          <ul>
+            <li><strong>Camera:</strong> used only when you choose to take a photo.</li>
+            <li><strong>Photo Library:</strong> used to select reference images.</li>
+            <li><strong>Add Photos:</strong> used to save completed images.</li>
+          </ul>
+        </div>
+        <div class="lang-card">
+          <span class="lang-label">中文</span>
+          <h3>权限说明</h3>
+          <ul>
+            <li><strong>相机权限：</strong>仅在你主动拍照时使用。</li>
+            <li><strong>相册读取权限：</strong>用于选择参考照片或已有照片。</li>
+            <li><strong>相册写入权限：</strong>用于保存导出的成品图片。</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    
+
+    <section id="privacy">
+      <h2>Privacy Policy / 隐私政策</h2>
+      <p class="small">Effective Date / 生效日期：July 1, 2026</p>
+
+      <div class="dual-block">
+        <div class="lang-card">
+          <span class="lang-label">English</span>
+          <h3>1. About Information Collection</h3>
+          <p>
+            Timeless Cam does not require account registration and does not collect any
+            personal information.
+          </p>
+        </div>
+        <div class="lang-card">
+          <span class="lang-label">中文</span>
+          <h3>1. 关于信息收集</h3>
+          <p>
+            Timeless Cam（时光相机）无需注册账号，也不会主动收集你的任何个人信息。
+          </p>
+        </div>
+      </div>
+
+      <div class="dual-block">
+        <div class="lang-card">
+          <span class="lang-label">English</span>
+          <h3>2. Camera and Photo Access</h3>
+          <p>
+            Timeless Cam may request access to your camera and photo library so you can
+            capture, select, edit, combine, and save images. Access is used only when
+            you choose to use these features.
+          </p>
+        </div>
+        <div class="lang-card">
+          <span class="lang-label">中文</span>
+          <h3>2. 相机与相册权限</h3>
+          <p>
+            Timeless Cam （时光相机）可能会请求访问你的相机和相册，用于拍摄、选择、编辑、组合和保存图片。
+            这些权限仅在你主动使用相关功能时才会被使用。
+          </p>
+        </div>
+      </div>
+
+      <div class="dual-block">
+        <div class="lang-card">
+          <span class="lang-label">English</span>
+          <h3>3. Local Processing</h3>
+          <p>
+            Photos and edited images are processed locally on your device. Timeless Cam
+            does not upload your photos to online servers.
+          </p>
+        </div>
+        <div class="lang-card">
+          <span class="lang-label">中文</span>
+          <h3>3. 本地处理</h3>
+          <p>
+            照片及编辑结果均在你的设备本地处理。Timeless Cam （时光相机）不会将你的照片上传到服务器。
+          </p>
+        </div>
+      </div>
+
+      <div class="dual-block">
+        <div class="lang-card">
+          <span class="lang-label">English</span>
+          <h3>4. Analytics and Advertising</h3>
+          <p>
+            Timeless Cam does not use an'y third-party advertising services and does
+            not track users across apps or websites. It does not use third-party analytics
+            services to collect user activity.
+          </p>
+        </div>
+        <div class="lang-card">
+          <span class="lang-label">中文</span>
+          <h3>4. 统计与广告</h3>
+          <p>
+            Timeless Cam（时光相机）不使用任何第三方广告服务，也不会跨应用或网站跟踪用户；同时不使用第三方统计服务来收集用户行为数据。
+          </p>
+        </div>
+      </div>
+
+      <div class="dual-block">
+        <div class="lang-card">
+          <span class="lang-label">English</span>
+          <h3>5. Data Sharing</h3>
+          <p>
+            Timeless Cam does not sell, rent, or share personal data with third parties.
+          </p>
+        </div>
+        <div class="lang-card">
+          <span class="lang-label">中文</span>
+          <h3>5. 数据共享</h3>
+          <p>
+            Timeless Cam（时光相机）不出售、出租或向第三方共享个人数据。
+          </p>
+        </div>
+      </div>
+
+      <div class="dual-block">
+        <div class="lang-card">
+          <span class="lang-label">English</span>
+          <h3>6. Local Storage</h3>
+          <p>
+            App settings, project information, and temporary image-processing data may
+            be stored locally on your device. </p>
+        </div>
+        <div class="lang-card">
+          <span class="lang-label">中文</span>
+          <h3>6. 本地存储</h3>
+          <p>
+            应用设置、项目信息及临时图像处理数据可能会保存在你的设备本地。
+          </p>
+        </div>
+      </div>
+
+      <div class="dual-block">
+        <div class="lang-card">
+          <span class="lang-label">English</span>
+          <h3>7. Children’s Privacy</h3>
+          <p>
+            Timeless Cam does not knowingly collect any personal information from children.
+          </p>
+        </div>
+        <div class="lang-card">
+          <span class="lang-label">中文</span>
+          <h3>7. 儿童隐私</h3>
+          <p>
+            Timeless Cam（时光相机）不会故意收集任何儿童的个人信息。
+          </p>
+        </div>
+      </div>
+
+      
+    </section>
+
+    <section id="contact">
+      <h2>Contact / 联系方式</h2>
+      <p class="section-desc">If you need help, have feedback, or want to report an issue, please contact us by email:<br>
+        如需技术支持、问题反馈或其他帮助，请通过以下方式联系我们:
+      </p>
+<p>
+        <a href="mailto:Laura_1024@163.com">Laura_1024@163.com</a>
+      </p>
+
+      
+    </section>
+  </main>
+
+  <footer class="wrap">
+    <div>© 2026 Timeless Cam. All rights reserved.</div>
+    <div class="footer-line">
+      <a href="http://localhost:8765/preview%20(3).html#support">Support</a> ·
+      <a href="http://localhost:8765/preview%20(3).html#faq">FAQ</a> ·
+      <a href="http://localhost:8765/preview%20(3).html#privacy">Privacy Policy</a> ·
+      <a href="http://localhost:8765/preview%20(3).html#contact">Contact</a>
+    </div>
+  </footer>
+
+<div id="sqrx-content-container"><div class="squarex_ext_modal"><div class="squarex_ext_dialog-container"><div id="module_dialog_root__disposableFileViewer"><div class="squarex_ext_dialog squarex_ext_light squarex_ext__hidden"></div></div></div></div></div></body></html>
